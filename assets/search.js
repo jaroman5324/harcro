@@ -126,7 +126,7 @@
     if (a === b) { out.innerHTML = '<p style="margin:14px 0 0;color:var(--muted)">Pick two different people.</p>'; return; }
     var aw = 0, bw = 0, split = 0, same = 0, both = 0;
     D.games.forEach(function (g) {
-      var pa = g[13][a], pb = g[13][b]; if (!pa || !pb || g[11] === 'cancelled') return;
+      var pa = g[13][a], pb = g[13][b]; if (!pa || !pb || g[11] === 'cancelled' || D.seasons[g[0]].live) return;
       both++;
       if (pa[1] === pb[1] && pa[1] !== 0) { same++; return; }
       split++; if (pa[2] === 1 && pb[2] === 0) aw++; else if (pb[2] === 1 && pa[2] === 0) bw++;
