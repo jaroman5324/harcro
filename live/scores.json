@@ -690,7 +690,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "12:09 - 2nd"
+     "shortDetail": "6:41 - 2nd"
     }
    },
    "competitions": [
@@ -704,7 +704,7 @@
         "name": "Green Wave",
         "abbreviation": "TULN"
        },
-       "score": "7",
+       "score": "10",
        "winner": false
       },
       {
