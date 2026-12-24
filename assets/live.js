@@ -87,6 +87,64 @@
     return code;
   }
 
+  // ---- live scores (ESPN's public scoreboard) ----
+  var ALIAS = { 'ole miss': ['mississippi'], 'mississippi': ['ole miss'], 'ucf': ['central florida'], 'usc': ['southern california'],
+    'uconn': ['connecticut'], 'smu': ['southern methodist'], 'tcu': ['texas christian'], 'byu': ['brigham young'], 'lsu': ['louisiana state'],
+    'miami': ['miami fl', 'miami (fl)'], 'nc state': ['north carolina state'], 'pitt': ['pittsburgh'], 'unlv': ['nevada las vegas'] };
+  function norm(t) { return String(t || '').replace(/^#\d+\s*/, '').toLowerCase().replace(/[^a-z0-9() ]/g, '').replace(/\s+/g, ' ').trim(); }
+  function names(t) { var n = norm(t); return [n].concat(ALIAS[n] || []); }
+  function sameTeam(sheetName, team) {
+    var c = [team.location, team.displayName, team.shortDisplayName, team.name, team.abbreviation].map(norm);
+    return names(sheetName).some(function (n) { return c.indexOf(n) >= 0; });
+  }
+  function sheetDate(md) {
+    var m = String(md || '').match(/(\d+)\/(\d+)/); if (!m) return null;
+    var mo = +m[1], yr = mo >= 8 ? 2026 : 2027; return new Date(yr, mo - 1, +m[2]);
+  }
+  var LIVE = { events: null, at: null, failed: false };
+  function fetchScores() {
+    var url = 'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261210-20270131&seasontype=3&limit=400';
+    return fetch(url, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { LIVE.events = j.events || []; LIVE.at = new Date(); LIVE.failed = false; })
+      .catch(function () { LIVE.failed = true; });
+  }
+  function applyScores(d) {
+    d.games.forEach(function (g) { g.live = null; g.auto = false; g.score = null; });
+    for (var pass = 0; pass < 3; pass++) applyOnce(d);
+  }
+  function applyOnce(d) {
+    var byBowl = {};
+    d.games.forEach(function (g) { var k = g.bowl.toLowerCase().split(/[ (]/)[0]; byBowl[k] = g; });
+    d.games.forEach(function (g) {
+      g.n1 = g.t1; g.n2 = g.t2; g.c1 = g.a1; g.c2 = g.a2;
+      [1, 2].forEach(function (i) {               // "Winner Peach" -> the Peach Bowl's winner
+        var m = String(g['t' + i]).match(/^Winner (\S+)/i);
+        if (!m) return;
+        var src = byBowl[m[1].toLowerCase()];
+        if (src && src.win) { g['c' + i] = src.win; g['n' + i] = src.win === src.c1 ? src.n1 : src.win === src.c2 ? src.n2 : src.win; }
+      });
+    });
+    if (!LIVE.events) return;
+    d.games.forEach(function (g) {
+      if (/^Winner /i.test(g.n1) || /^Winner /i.test(g.n2)) return;
+      var when = sheetDate(g.date), ev = null;
+      LIVE.events.some(function (e) {
+        var cs = e.competitions[0].competitors; if (cs.length !== 2) return false;
+        if (when && Math.abs(new Date(e.date) - when) > 4 * 864e5) return false;
+        var a = sameTeam(g.n1, cs[0].team) && sameTeam(g.n2, cs[1].team), b = sameTeam(g.n1, cs[1].team) && sameTeam(g.n2, cs[0].team);
+        if (a || b) { ev = e; return true; } return false;
+      });
+      if (!ev) return;
+      var cs = ev.competitions[0].competitors, st = ev.status.type;
+      var one = sameTeam(g.n1, cs[0].team) ? cs[0] : cs[1], two = one === cs[0] ? cs[1] : cs[0];
+      g.score = { s1: one.score, s2: two.score };
+      if (st.state === 'in') g.live = (st.shortDetail || 'In progress');
+      if (st.completed && !g.win) {
+        if (one.winner) { g.win = g.c1; g.auto = true; } else if (two.winner) { g.win = g.c2; g.auto = true; }
+      }
+    });
+  }
+
   function render(d, source, when) {
     var totals = {}, decided = 0, left = 0;
     d.players.forEach(function (p) { totals[p.name] = 0; });
@@ -105,17 +163,25 @@
     var status = decided === d.games.length
       ? 'Final: all ' + d.games.length + ' games decided.'
       : decided + ' of ' + d.games.length + ' games decided, ' + left + ' points still to play for.';
-    var whenTxt = when ? ' Sheet updated ' + when.toLocaleDateString(undefined, { month: 'long', day: 'numeric' }) + '.' : '';
-    setAll('status', 'Live from the ' + esc(source) + ': ' + status + whenTxt);
-    setAll('statusbox', '<strong>Live from the ' + esc(source) + '.</strong> ' + status + whenTxt + ' Ties are broken by the tie-breaker at the end of the season.');
+    var autoN = d.games.filter(function (g) { return g.auto; }).length, liveN = d.games.filter(function (g) { return g.live; }).length;
+    var whenTxt = (autoN ? ' ' + autoN + ' result' + (autoN > 1 ? 's' : '') + ' filled in from live scores.' : '') +
+      (liveN ? ' ' + liveN + ' game' + (liveN > 1 ? 's' : '') + ' in progress.' : '') +
+      (LIVE.at ? ' Scores checked ' + LIVE.at.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + '.' : (LIVE.failed ? ' Live scores unavailable right now.' : '')) +
+      (when ? ' Sheet updated ' + when.toLocaleDateString(undefined, { month: 'long', day: 'numeric' }) + '.' : '');
+    setAll('status', 'Live from the ' + esc(source) + ' and live scores: ' + status + whenTxt + ' <button type="button" data-refresh class="pill" style="margin-left:6px;padding:4px 12px;font-size:14px">Refresh scores</button>');
+    setAll('statusbox', '<strong>Live from the ' + esc(source) + ' and live scores.</strong> ' + status + whenTxt + ' Ties are broken by the tie-breaker at the end of the season. <button type="button" data-refresh class="pill" style="margin-left:6px;padding:4px 12px;font-size:14px">Refresh scores</button>');
+    document.querySelectorAll('[data-refresh]').forEach(function (b) { b.onclick = function () { b.disabled = true; b.textContent = 'Checking…'; refresh(); }; });
 
     var grid = document.querySelector('[data-live="grid"]');
     if (grid) {
       var head = '<tr><th scope="col">Game</th><th scope="col">Result</th>' + d.players.map(function (p) {
         return '<th scope="col" class="pl">' + esc(p.name.replace('Mike Hartley', 'Mike H.')) + '</th>'; }).join('') + '</tr>';
       var body = d.games.map(function (g) {
-        var res = g.win ? esc(teamName(g, g.win)) + ' won' : '<span class="dim">To be played</span>';
-        var teams = (g.t1 && g.t2) ? esc(g.t1) + ' vs ' + esc(g.t2) : '';
+        var sc = g.score ? ' ' + esc(g.c1) + ' ' + esc(g.score.s1) + ', ' + esc(g.c2) + ' ' + esc(g.score.s2) : '';
+        var res = g.win ? esc(g.win === g.c1 ? g.n1.replace(/^#\d+\s*/, '') : g.win === g.c2 ? g.n2.replace(/^#\d+\s*/, '') : g.win) + ' won' + (g.score ? '<small style="color:var(--muted);font-weight:400">' + sc + (g.auto ? ' · from live scores' : '') + '</small>' : '')
+          : g.live ? '<strong style="color:#B3261E">Live</strong>' + sc + '<small style="color:var(--muted);font-weight:400">' + esc(g.live) + '</small>'
+          : '<span class="dim">To be played</span>';
+        var teams = (g.n1 && g.n2) ? esc(g.n1) + ' vs ' + esc(g.n2) : '';
         var cells = d.players.map(function (p) {
           var k = g.picks[p.name];
           if (!k) return '<td class="g n">·</td>';
@@ -152,9 +218,23 @@
       })
       .then(function (x) {
         var d = pickWorkbook(x.wb);
-        if (d) render(d, x.source, x.when);
+        if (!d) return;
+        SHEET = { d: d, source: x.source, when: x.when };
+        d.games.forEach(function (g) { g.sheetWin = g.win; });
+        render(d, x.source, x.when);
+        return refresh();
       })
       .catch(function () { /* keep the standings built into the page */ });
+  }
+  var SHEET = null, timer = null;
+  function refresh() {
+    return fetchScores().then(function () {
+      if (!SHEET) return;
+      var d = SHEET.d; d.games.forEach(function (g) { g.win = g.sheetWin; });
+      applyScores(d); render(d, SHEET.source, SHEET.when);
+      clearTimeout(timer);
+      if (d.games.some(function (g) { return g.live; })) timer = setTimeout(refresh, 120000);   // every 2 minutes while games are on
+    });
   }
   waitForXLSX(load);
 })();
