@@ -690,7 +690,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "15:00 - 2nd"
+     "shortDetail": "12:09 - 2nd"
     }
    },
    "competitions": [
@@ -715,7 +715,7 @@
         "name": "Cowboys",
         "abbreviation": "WYO"
        },
-       "score": "10",
+       "score": "17",
        "winner": false
       }
      ]
