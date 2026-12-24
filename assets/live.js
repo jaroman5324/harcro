@@ -102,9 +102,12 @@
     var mo = +m[1], yr = mo >= 8 ? 2026 : 2027; return new Date(yr, mo - 1, +m[2]);
   }
   var LIVE = { events: null, at: null, failed: false };
+  function getJSON(url) { return fetch(url, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
   function fetchScores() {
-    var url = 'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261210-20270131&seasontype=3&limit=400';
-    return fetch(url, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    // 1) straight from ESPN; 2) if the browser can't reach it, the copy GitHub saves every 10 minutes
+    var url = 'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261210-20270131&seasontype=3&groups=80&limit=400';
+    return getJSON(url).then(function (j) { LIVE.via = 'ESPN'; return j; })
+      .catch(function () { return getJSON('live/scores.json?t=' + Date.now()).then(function (j) { LIVE.via = 'saved'; return j; }); })
       .then(function (j) { LIVE.events = j.events || []; LIVE.at = new Date(); LIVE.failed = false; })
       .catch(function () { LIVE.failed = true; });
   }
@@ -166,7 +169,7 @@
     var autoN = d.games.filter(function (g) { return g.auto; }).length, liveN = d.games.filter(function (g) { return g.live; }).length;
     var whenTxt = (autoN ? ' ' + autoN + ' result' + (autoN > 1 ? 's' : '') + ' filled in from live scores.' : '') +
       (liveN ? ' ' + liveN + ' game' + (liveN > 1 ? 's' : '') + ' in progress.' : '') +
-      (LIVE.at ? ' Scores checked ' + LIVE.at.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + '.' : (LIVE.failed ? ' Live scores unavailable right now.' : '')) +
+      (LIVE.at ? ' Live scores checked ' + LIVE.at.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + (LIVE.via === 'saved' ? ' (saved copy)' : '') + '.' : (LIVE.failed ? ' Couldn\'t reach live scores, so this shows the recap sheet only.' : '')) +
       (when ? ' Sheet updated ' + when.toLocaleDateString(undefined, { month: 'long', day: 'numeric' }) + '.' : '');
     setAll('status', 'Live from the ' + esc(source) + ' and live scores: ' + status + whenTxt + ' <button type="button" data-refresh class="pill" style="margin-left:6px;padding:4px 12px;font-size:14px">Refresh scores</button>');
     setAll('statusbox', '<strong>Live from the ' + esc(source) + ' and live scores.</strong> ' + status + whenTxt + ' Ties are broken by the tie-breaker at the end of the season. <button type="button" data-refresh class="pill" style="margin-left:6px;padding:4px 12px;font-size:14px">Refresh scores</button>');
