@@ -105,7 +105,7 @@
   function getJSON(url) { return fetch(url, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
   function fetchScores() {
     // 1) straight from ESPN; 2) if the browser can't reach it, the copy GitHub saves every 10 minutes
-    var url = 'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261210-20270131&seasontype=3&groups=80&limit=400';
+    var url = 'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=2026&seasontype=3&groups=80&limit=300';
     return getJSON(url).then(function (j) { LIVE.via = 'ESPN'; return j; })
       .catch(function () { return getJSON('live/scores.json?t=' + Date.now()).then(function (j) { LIVE.via = 'saved'; return j; }); })
       .then(function (j) { LIVE.events = j.events || []; LIVE.at = new Date(); LIVE.failed = false; })
