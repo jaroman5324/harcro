@@ -1,1 +1,1790 @@
-{"events":[]}
+{
+ "events": [
+  {
+   "date": "2026-12-15T22:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Tulsa",
+        "displayName": "Tulsa Golden Hurricane",
+        "shortDisplayName": "Tulsa",
+        "name": "Golden Hurricane",
+        "abbreviation": "TLSA"
+       },
+       "score": "29",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Kennesaw State",
+        "displayName": "Kennesaw State Owls",
+        "shortDisplayName": "Kennesaw St",
+        "name": "Owls",
+        "abbreviation": "KENN"
+       },
+       "score": "23",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16T02:00Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "North Texas",
+        "displayName": "North Texas Mean Green",
+        "shortDisplayName": "North Texas",
+        "name": "Mean Green",
+        "abbreviation": "UNT"
+       },
+       "score": "44",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Buffalo",
+        "displayName": "Buffalo Bulls",
+        "shortDisplayName": "Buffalo",
+        "name": "Bulls",
+        "abbreviation": "BUFF"
+       },
+       "score": "35",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17T00:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Fresno State",
+        "displayName": "Fresno State Bulldogs",
+        "shortDisplayName": "Fresno St",
+        "name": "Bulldogs",
+        "abbreviation": "FRES"
+       },
+       "score": "38",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "South Alabama",
+        "displayName": "South Alabama Jaguars",
+        "shortDisplayName": "South Alabama",
+        "name": "Jaguars",
+        "abbreviation": "USA"
+       },
+       "score": "7",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18T16:00Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Florida Atlantic",
+        "displayName": "Florida Atlantic Owls",
+        "shortDisplayName": "FAU",
+        "name": "Owls",
+        "abbreviation": "FAU"
+       },
+       "score": "17",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "UConn",
+        "displayName": "UConn Huskies",
+        "shortDisplayName": "UConn",
+        "name": "Huskies",
+        "abbreviation": "CONN"
+       },
+       "score": "42",
+       "winner": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18T19:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Alabama",
+        "displayName": "Alabama Crimson Tide",
+        "shortDisplayName": "Alabama",
+        "name": "Crimson Tide",
+        "abbreviation": "ALA"
+       },
+       "score": "37",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Cincinnati",
+        "displayName": "Cincinnati Bearcats",
+        "shortDisplayName": "Cincinnati",
+        "name": "Bearcats",
+        "abbreviation": "CIN"
+       },
+       "score": "27",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "BYU",
+        "displayName": "BYU Cougars",
+        "shortDisplayName": "BYU",
+        "name": "Cougars",
+        "abbreviation": "BYU"
+       },
+       "score": "31",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Indiana",
+        "displayName": "Indiana Hoosiers",
+        "shortDisplayName": "Indiana",
+        "name": "Hoosiers",
+        "abbreviation": "IU"
+       },
+       "score": "21",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19T17:00Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Tennessee",
+        "displayName": "Tennessee Volunteers",
+        "shortDisplayName": "Tennessee",
+        "name": "Volunteers",
+        "abbreviation": "TENN"
+       },
+       "score": "24",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Iowa",
+        "displayName": "Iowa Hawkeyes",
+        "shortDisplayName": "Iowa",
+        "name": "Hawkeyes",
+        "abbreviation": "IOWA"
+       },
+       "score": "25",
+       "winner": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19T20:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Texas",
+        "displayName": "Texas Longhorns",
+        "shortDisplayName": "Texas",
+        "name": "Longhorns",
+        "abbreviation": "TEX"
+       },
+       "score": "44",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Boise State",
+        "displayName": "Boise State Broncos",
+        "shortDisplayName": "Boise St",
+        "name": "Broncos",
+        "abbreviation": "BOIS"
+       },
+       "score": "18",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20T00:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final/2OT"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Miami",
+        "displayName": "Miami Hurricanes",
+        "shortDisplayName": "Miami",
+        "name": "Hurricanes",
+        "abbreviation": "MIA"
+       },
+       "score": "35",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Texas Tech",
+        "displayName": "Texas Tech Red Raiders",
+        "shortDisplayName": "Texas Tech",
+        "name": "Red Raiders",
+        "abbreviation": "TTU"
+       },
+       "score": "33",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21T16:00Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Middle Tennessee",
+        "displayName": "Middle Tennessee Blue Raiders",
+        "shortDisplayName": "MTSU",
+        "name": "Blue Raiders",
+        "abbreviation": "MTSU"
+       },
+       "score": "10",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "App State",
+        "displayName": "App State Mountaineers",
+        "shortDisplayName": "App State",
+        "name": "Mountaineers",
+        "abbreviation": "APP"
+       },
+       "score": "45",
+       "winner": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21T19:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Texas State",
+        "displayName": "Texas State Bobcats",
+        "shortDisplayName": "Texas St",
+        "name": "Bobcats",
+        "abbreviation": "TXST"
+       },
+       "score": "65",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Western Michigan",
+        "displayName": "Western Michigan Broncos",
+        "shortDisplayName": "W Michigan",
+        "name": "Broncos",
+        "abbreviation": "WMU"
+       },
+       "score": "17",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22T18:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Miami (OH)",
+        "displayName": "Miami (OH) RedHawks",
+        "shortDisplayName": "Miami OH",
+        "name": "RedHawks",
+        "abbreviation": "M-OH"
+       },
+       "score": "28",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Delaware",
+        "displayName": "Delaware Blue Hens",
+        "shortDisplayName": "Delaware",
+        "name": "Blue Hens",
+        "abbreviation": "DEL"
+       },
+       "score": "9",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22T22:00Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Georgia Southern",
+        "displayName": "Georgia Southern Eagles",
+        "shortDisplayName": "GA Southern",
+        "name": "Eagles",
+        "abbreviation": "GASO"
+       },
+       "score": "21",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Toledo",
+        "displayName": "Toledo Rockets",
+        "shortDisplayName": "Toledo",
+        "name": "Rockets",
+        "abbreviation": "TOL"
+       },
+       "score": "13",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23T01:40Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Washington",
+        "displayName": "Washington Huskies",
+        "shortDisplayName": "Washington",
+        "name": "Huskies",
+        "abbreviation": "WASH"
+       },
+       "score": "41",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Arizona State",
+        "displayName": "Arizona State Sun Devils",
+        "shortDisplayName": "Arizona St",
+        "name": "Sun Devils",
+        "abbreviation": "ASU"
+       },
+       "score": "23",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23T19:00Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Jacksonville State",
+        "displayName": "Jacksonville State Gamecocks",
+        "shortDisplayName": "Jax State",
+        "name": "Gamecocks",
+        "abbreviation": "JXST"
+       },
+       "score": "25",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Louisiana",
+        "displayName": "Louisiana Ragin' Cajuns",
+        "shortDisplayName": "Louisiana",
+        "name": "Ragin' Cajuns",
+        "abbreviation": "UL"
+       },
+       "score": "31",
+       "winner": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23T22:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Air Force",
+        "displayName": "Air Force Falcons",
+        "shortDisplayName": "Air Force",
+        "name": "Falcons",
+        "abbreviation": "AFA"
+       },
+       "score": "31",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "UTSA",
+        "displayName": "UTSA Roadrunners",
+        "shortDisplayName": "UTSA",
+        "name": "Roadrunners",
+        "abbreviation": "UTSA"
+       },
+       "score": "7",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24T00:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Oregon State",
+        "displayName": "Oregon State Beavers",
+        "shortDisplayName": "Oregon St",
+        "name": "Beavers",
+        "abbreviation": "ORST"
+       },
+       "score": "35",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Stanford",
+        "displayName": "Stanford Cardinal",
+        "shortDisplayName": "Stanford",
+        "name": "Cardinal",
+        "abbreviation": "STAN"
+       },
+       "score": "50",
+       "winner": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24T02:00Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "New Mexico",
+        "displayName": "New Mexico Lobos",
+        "shortDisplayName": "New Mexico",
+        "name": "Lobos",
+        "abbreviation": "UNM"
+       },
+       "score": "34",
+       "winner": true
+      },
+      {
+       "team": {
+        "location": "Liberty",
+        "displayName": "Liberty Flames",
+        "shortDisplayName": "Liberty",
+        "name": "Flames",
+        "abbreviation": "LIB"
+       },
+       "score": "20",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24T19:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/24 - 2:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Tulane",
+        "displayName": "Tulane Green Wave",
+        "shortDisplayName": "Tulane",
+        "name": "Green Wave",
+        "abbreviation": "TULN"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Wyoming",
+        "displayName": "Wyoming Cowboys",
+        "shortDisplayName": "Wyoming",
+        "name": "Cowboys",
+        "abbreviation": "WYO"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25T00:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/24 - 7:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "UNLV",
+        "displayName": "UNLV Rebels",
+        "shortDisplayName": "UNLV",
+        "name": "Rebels",
+        "abbreviation": "UNLV"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "San Diego State",
+        "displayName": "San Diego State Aztecs",
+        "shortDisplayName": "San Diego St",
+        "name": "Aztecs",
+        "abbreviation": "SDSU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26T17:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/26 - 12:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Northwestern",
+        "displayName": "Northwestern Wildcats",
+        "shortDisplayName": "Northwestern",
+        "name": "Wildcats",
+        "abbreviation": "NU"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Virginia",
+        "displayName": "Virginia Cavaliers",
+        "shortDisplayName": "Virginia",
+        "name": "Cavaliers",
+        "abbreviation": "UVA"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26T19:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/26 - 2:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Pittsburgh",
+        "displayName": "Pittsburgh Panthers",
+        "shortDisplayName": "Pitt",
+        "name": "Panthers",
+        "abbreviation": "PITT"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "James Madison",
+        "displayName": "James Madison Dukes",
+        "shortDisplayName": "James Madison",
+        "name": "Dukes",
+        "abbreviation": "JMU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26T20:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/26 - 3:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "North Carolina",
+        "displayName": "North Carolina Tar Heels",
+        "shortDisplayName": "North Carolina",
+        "name": "Tar Heels",
+        "abbreviation": "UNC"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Illinois",
+        "displayName": "Illinois Fighting Illini",
+        "shortDisplayName": "Illinois",
+        "name": "Fighting Illini",
+        "abbreviation": "ILL"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26T22:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/26 - 5:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Central Michigan",
+        "displayName": "Central Michigan Chippewas",
+        "shortDisplayName": "C Michigan",
+        "name": "Chippewas",
+        "abbreviation": "CMU"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Marshall",
+        "displayName": "Marshall Thundering Herd",
+        "shortDisplayName": "Marshall",
+        "name": "Thundering Herd",
+        "abbreviation": "MRSH"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27T00:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/26 - 7:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "UCF",
+        "displayName": "UCF Knights",
+        "shortDisplayName": "UCF",
+        "name": "Knights",
+        "abbreviation": "UCF"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Minnesota",
+        "displayName": "Minnesota Golden Gophers",
+        "shortDisplayName": "Minnesota",
+        "name": "Golden Gophers",
+        "abbreviation": "MINN"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28T19:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/28 - 2:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Virginia Tech",
+        "displayName": "Virginia Tech Hokies",
+        "shortDisplayName": "Virginia Tech",
+        "name": "Hokies",
+        "abbreviation": "VT"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Army",
+        "displayName": "Army Black Knights",
+        "shortDisplayName": "Army",
+        "name": "Black Knights",
+        "abbreviation": "ARMY"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28T22:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/28 - 5:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Arizona",
+        "displayName": "Arizona Wildcats",
+        "shortDisplayName": "Arizona",
+        "name": "Wildcats",
+        "abbreviation": "ARIZ"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Duke",
+        "displayName": "Duke Blue Devils",
+        "shortDisplayName": "Duke",
+        "name": "Blue Devils",
+        "abbreviation": "DUKE"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29T19:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/29 - 2:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "South Carolina",
+        "displayName": "South Carolina Gamecocks",
+        "shortDisplayName": "South Carolina",
+        "name": "Gamecocks",
+        "abbreviation": "SC"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "East Carolina",
+        "displayName": "East Carolina Pirates",
+        "shortDisplayName": "East Carolina",
+        "name": "Pirates",
+        "abbreviation": "ECU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29T22:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/29 - 5:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Clemson",
+        "displayName": "Clemson Tigers",
+        "shortDisplayName": "Clemson",
+        "name": "Tigers",
+        "abbreviation": "CLEM"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Oklahoma State",
+        "displayName": "Oklahoma State Cowboys",
+        "shortDisplayName": "Oklahoma St",
+        "name": "Cowboys",
+        "abbreviation": "OKST"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30T02:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/29 - 9:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Oregon",
+        "displayName": "Oregon Ducks",
+        "shortDisplayName": "Oregon",
+        "name": "Ducks",
+        "abbreviation": "ORE"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Houston",
+        "displayName": "Houston Cougars",
+        "shortDisplayName": "Houston",
+        "name": "Cougars",
+        "abbreviation": "HOU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30T16:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/30 - 11:30 AM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Auburn",
+        "displayName": "Auburn Tigers",
+        "shortDisplayName": "Auburn",
+        "name": "Tigers",
+        "abbreviation": "AUB"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Louisville",
+        "displayName": "Louisville Cardinals",
+        "shortDisplayName": "Louisville",
+        "name": "Cardinals",
+        "abbreviation": "LOU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30T20:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/30 - 3:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Kentucky",
+        "displayName": "Kentucky Wildcats",
+        "shortDisplayName": "Kentucky",
+        "name": "Wildcats",
+        "abbreviation": "UK"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Penn State",
+        "displayName": "Penn State Nittany Lions",
+        "shortDisplayName": "Penn State",
+        "name": "Nittany Lions",
+        "abbreviation": "PSU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31T00:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/30 - 7:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Utah",
+        "displayName": "Utah Utes",
+        "shortDisplayName": "Utah",
+        "name": "Utes",
+        "abbreviation": "UTAH"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Miami",
+        "displayName": "Miami Hurricanes",
+        "shortDisplayName": "Miami",
+        "name": "Hurricanes",
+        "abbreviation": "MIA"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31T17:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/31 - 12:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Nebraska",
+        "displayName": "Nebraska Cornhuskers",
+        "shortDisplayName": "Nebraska",
+        "name": "Cornhuskers",
+        "abbreviation": "NEB"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Florida",
+        "displayName": "Florida Gators",
+        "shortDisplayName": "Florida",
+        "name": "Gators",
+        "abbreviation": "FLA"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31T19:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/31 - 2:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "UCLA",
+        "displayName": "UCLA Bruins",
+        "shortDisplayName": "UCLA",
+        "name": "Bruins",
+        "abbreviation": "UCLA"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "SMU",
+        "displayName": "SMU Mustangs",
+        "shortDisplayName": "SMU",
+        "name": "Mustangs",
+        "abbreviation": "SMU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31T20:45Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/31 - 3:45 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Ole Miss",
+        "displayName": "Ole Miss Rebels",
+        "shortDisplayName": "Ole Miss",
+        "name": "Rebels",
+        "abbreviation": "MISS"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "USC",
+        "displayName": "USC Trojans",
+        "shortDisplayName": "USC",
+        "name": "Trojans",
+        "abbreviation": "USC"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01T00:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "12/31 - 7:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Missouri",
+        "displayName": "Missouri Tigers",
+        "shortDisplayName": "Missouri",
+        "name": "Tigers",
+        "abbreviation": "MIZ"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Baylor",
+        "displayName": "Baylor Bears",
+        "shortDisplayName": "Baylor",
+        "name": "Bears",
+        "abbreviation": "BAY"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01T17:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/1 - 12:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Notre Dame",
+        "displayName": "Notre Dame Fighting Irish",
+        "shortDisplayName": "Notre Dame",
+        "name": "Fighting Irish",
+        "abbreviation": "ND"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Iowa",
+        "displayName": "Iowa Hawkeyes",
+        "shortDisplayName": "Iowa",
+        "name": "Hawkeyes",
+        "abbreviation": "IOWA"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01T21:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/1 - 4:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Georgia",
+        "displayName": "Georgia Bulldogs",
+        "shortDisplayName": "Georgia",
+        "name": "Bulldogs",
+        "abbreviation": "UGA"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "BYU",
+        "displayName": "BYU Cougars",
+        "shortDisplayName": "BYU",
+        "name": "Cougars",
+        "abbreviation": "BYU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02T01:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/1 - 8:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Wake Forest",
+        "displayName": "Wake Forest Demon Deacons",
+        "shortDisplayName": "Wake Forest",
+        "name": "Demon Deacons",
+        "abbreviation": "WAKE"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Texas",
+        "displayName": "Texas Longhorns",
+        "shortDisplayName": "Texas",
+        "name": "Longhorns",
+        "abbreviation": "TEX"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02T17:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/2 - 12:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Wisconsin",
+        "displayName": "Wisconsin Badgers",
+        "shortDisplayName": "Wisconsin",
+        "name": "Badgers",
+        "abbreviation": "WIS"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Oklahoma",
+        "displayName": "Oklahoma Sooners",
+        "shortDisplayName": "Oklahoma",
+        "name": "Sooners",
+        "abbreviation": "OU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02T20:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/2 - 3:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Louisiana Tech",
+        "displayName": "Louisiana Tech Bulldogs",
+        "shortDisplayName": "Louisiana Tech",
+        "name": "Bulldogs",
+        "abbreviation": "LT"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Memphis",
+        "displayName": "Memphis Tigers",
+        "shortDisplayName": "Memphis",
+        "name": "Tigers",
+        "abbreviation": "MEM"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02T21:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/2 - 4:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "North Dakota State",
+        "displayName": "North Dakota State Bison",
+        "shortDisplayName": "N Dakota St",
+        "name": "Bison",
+        "abbreviation": "NDSU"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Ohio",
+        "displayName": "Ohio Bobcats",
+        "shortDisplayName": "Ohio",
+        "name": "Bobcats",
+        "abbreviation": "OHIO"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03T00:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/2 - 7:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "LSU",
+        "displayName": "LSU Tigers",
+        "shortDisplayName": "LSU",
+        "name": "Tigers",
+        "abbreviation": "LSU"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Iowa State",
+        "displayName": "Iowa State Cyclones",
+        "shortDisplayName": "Iowa State",
+        "name": "Cyclones",
+        "abbreviation": "ISU"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15T00:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/14 - 7:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "TBD",
+        "displayName": "TBD",
+        "shortDisplayName": "TBD",
+        "name": "TBD",
+        "abbreviation": "TBD"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "TBD",
+        "displayName": "TBD",
+        "shortDisplayName": "TBD",
+        "name": "TBD",
+        "abbreviation": "TBD"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16T00:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/15 - 7:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "TBD",
+        "displayName": "TBD",
+        "shortDisplayName": "TBD",
+        "name": "TBD",
+        "abbreviation": "TBD"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "TBD",
+        "displayName": "TBD",
+        "shortDisplayName": "TBD",
+        "name": "TBD",
+        "abbreviation": "TBD"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26T00:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/25 - 7:30 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "TBD",
+        "displayName": "TBD",
+        "shortDisplayName": "TBD",
+        "name": "TBD",
+        "abbreviation": "TBD"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "TBD",
+        "displayName": "TBD",
+        "shortDisplayName": "TBD",
+        "name": "TBD",
+        "abbreviation": "TBD"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
