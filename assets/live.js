@@ -175,6 +175,25 @@
     setAll('statusbox', '<strong>Live from the ' + esc(source) + ' and live scores.</strong> ' + status + whenTxt + ' Ties are broken by the tie-breaker at the end of the season. <button type="button" data-refresh class="pill" style="margin-left:6px;padding:4px 12px;font-size:14px">Refresh scores</button>');
     document.querySelectorAll('[data-refresh]').forEach(function (b) { b.onclick = function () { b.disabled = true; b.textContent = 'Checking…'; refresh(); }; });
 
+    // teams that can still be in each game: a pick of a team already knocked out counts as a loss now
+    var byBowl = {};
+    d.games.forEach(function (g) { byBowl[g.bowl.toLowerCase().split(/[ (]/)[0]] = g; });
+    function poss(g, depth) {
+      if (g.win) return [g.win];
+      if (depth > 5) return null;
+      var out = [];
+      for (var i = 1; i <= 2; i++) {
+        var m = String(g['t' + i] || '').match(/^Winner (\S+)/i);
+        if (m) {
+          var src = byBowl[m[1].toLowerCase()], ps = src ? poss(src, depth + 1) : null;
+          if (!ps) return null; out = out.concat(ps);
+        } else if (g['a' + i]) out.push(String(g['a' + i]).toUpperCase());
+        else return null;
+      }
+      return out;
+    }
+    function isOut(g, k) { if (g.win) return false; var ps = poss(g, 0); return !!ps && ps.indexOf(k) < 0; }
+
     var grid = document.querySelector('[data-live="grid"]');
     if (grid) {
       var head = '<tr><th scope="col">Game</th><th scope="col">Result</th>' + d.players.map(function (p) {
@@ -188,8 +207,9 @@
         var cells = d.players.map(function (p) {
           var k = g.picks[p.name];
           if (!k) return '<td class="g n">·</td>';
-          var cls = !g.win ? 'p' : (k === g.win ? 'r' : 'w');
-          return '<td class="g ' + cls + '" title="' + esc(teamName(g, k)) + '">' + esc(k) + '</td>';
+          var out = isOut(g, k);
+          var cls = out ? 'w x' : !g.win ? 'p' : (k === g.win ? 'r' : 'w');
+          return '<td class="g ' + cls + '" title="' + esc(teamName(g, k)) + (out ? ': already out, so this pick can\'t win' : '') + '">' + esc(k) + '</td>';
         }).join('');
         return '<tr><th scope="row" class="gm">' + esc(g.bowl) + '<small>' + esc(g.date) + (g.pts !== 1 ? ' · ' + g.pts + ' pts' : '') + '</small><small>' + teams + '</small></th><td class="res">' + res + '</td>' + cells + '</tr>';
       }).join('');

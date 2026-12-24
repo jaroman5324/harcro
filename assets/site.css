@@ -71,6 +71,7 @@ figure.scan figcaption .hand{font-size:24px;color:#3B3F2E}
 .picks td.g{font-size:13px;padding:8px 4px;text-align:center;border-left:1px solid #F0ECE3;white-space:nowrap}
 .picks td.r{background:var(--right);color:var(--green-dk);font-weight:700}
 .picks td.w{color:#7A808C}
+.picks td.x{text-decoration:line-through;text-decoration-color:#B3261E;text-decoration-thickness:2px}
 .picks td.n{color:#B0B4BC}
 .picks td.p{color:var(--ink);background:#FAF8F2}
 .picks thead th.pl{text-align:center;padding:9px 4px;font-size:12px;letter-spacing:.5px}
