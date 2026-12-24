@@ -26,7 +26,7 @@ From then on the standings follow the Google Sheet. If the Google Sheet can't be
 
 ## What's where
 
-- `index.html`, `seasons.html`, `season-YYYY-YY.html`, `history.html`, `records.html`, `players.html`, `search.html`, `memory.html`: the pages.
+- `index.html`, `seasons.html`, `season-YYYY-YY.html`, `history.html`, `records.html`, `players.html`, `search.html`: the pages.
 - `recaps/`: the original recap files (PDFs and spreadsheets). Contact details in the 1992 and 2015 letters are blacked out.
 - `scans/`: the recap images shown on each season page.
 - `data/picks.json`: every pick, used by the search page.
