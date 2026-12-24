@@ -688,9 +688,9 @@
    "date": "2026-12-24T19:30Z",
    "status": {
     "type": {
-     "state": "in",
-     "completed": false,
-     "shortDetail": "1:54 - 4th"
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
     }
    },
    "competitions": [
@@ -716,7 +716,7 @@
         "abbreviation": "WYO"
        },
        "score": "34",
-       "winner": false
+       "winner": true
       }
      ]
     }
