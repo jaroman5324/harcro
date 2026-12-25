@@ -728,7 +728,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "1:16 - 2nd"
+     "shortDetail": "0:17 - 2nd"
     }
    },
    "competitions": [
@@ -742,7 +742,7 @@
         "name": "Rebels",
         "abbreviation": "UNLV"
        },
-       "score": "20",
+       "score": "26",
        "winner": false
       },
       {
