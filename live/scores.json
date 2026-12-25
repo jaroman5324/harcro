@@ -728,7 +728,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "11:43 - 2nd"
+     "shortDetail": "8:49 - 2nd"
     }
    },
    "competitions": [
@@ -753,7 +753,7 @@
         "name": "Aztecs",
         "abbreviation": "SDSU"
        },
-       "score": "14",
+       "score": "22",
        "winner": false
       }
      ]
