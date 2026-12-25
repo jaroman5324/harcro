@@ -726,9 +726,9 @@
    "date": "2026-12-25T00:00Z",
    "status": {
     "type": {
-     "state": "in",
-     "completed": false,
-     "shortDetail": "3:44 - 4th"
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
     }
    },
    "competitions": [
@@ -743,7 +743,7 @@
         "abbreviation": "UNLV"
        },
        "score": "47",
-       "winner": false
+       "winner": true
       },
       {
        "team": {
