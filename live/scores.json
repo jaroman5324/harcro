@@ -842,7 +842,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "4:32 - 4th"
+     "shortDetail": "2:01 - 4th"
     }
    },
    "competitions": [
@@ -856,7 +856,7 @@
         "name": "Tar Heels",
         "abbreviation": "UNC"
        },
-       "score": "7",
+       "score": "14",
        "winner": false
       },
       {
@@ -880,7 +880,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "11:48 - 2nd"
+     "shortDetail": "8:24 - 2nd"
     }
    },
    "competitions": [
@@ -905,7 +905,7 @@
         "name": "Thundering Herd",
         "abbreviation": "MRSH"
        },
-       "score": "7",
+       "score": "14",
        "winner": false
       }
      ]
