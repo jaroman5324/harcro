@@ -804,7 +804,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "8:18 - 3rd"
+     "shortDetail": "6:34 - 3rd"
     }
    },
    "competitions": [
@@ -829,7 +829,7 @@
         "name": "Dukes",
         "abbreviation": "JMU"
        },
-       "score": "21",
+       "score": "28",
        "winner": false
       }
      ]
@@ -842,7 +842,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "8:18 - 2nd"
+     "shortDetail": "4:37 - 2nd"
     }
    },
    "competitions": [
