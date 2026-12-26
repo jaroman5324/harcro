@@ -766,7 +766,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "End of 3rd"
+     "shortDetail": "12:10 - 4th"
     }
    },
    "competitions": [
@@ -780,7 +780,7 @@
         "name": "Wildcats",
         "abbreviation": "NU"
        },
-       "score": "10",
+       "score": "17",
        "winner": false
       },
       {
@@ -804,7 +804,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "7:25 - 1st"
+     "shortDetail": "3:38 - 1st"
     }
    },
    "competitions": [
