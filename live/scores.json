@@ -804,7 +804,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "7:26 - 2nd"
+     "shortDetail": "4:32 - 2nd"
     }
    },
    "competitions": [
@@ -818,7 +818,7 @@
         "name": "Panthers",
         "abbreviation": "PITT"
        },
-       "score": "7",
+       "score": "10",
        "winner": false
       },
       {
@@ -829,7 +829,7 @@
         "name": "Dukes",
         "abbreviation": "JMU"
        },
-       "score": "14",
+       "score": "21",
        "winner": false
       }
      ]
