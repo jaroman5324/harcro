@@ -766,7 +766,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "10:16 - 3rd"
+     "shortDetail": "6:34 - 3rd"
     }
    },
    "competitions": [
@@ -802,9 +802,9 @@
    "date": "2026-12-26T19:00Z",
    "status": {
     "type": {
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "shortDetail": "12/26 - 2:00 PM EST"
+     "shortDetail": "11:55 - 1st"
     }
    },
    "competitions": [
