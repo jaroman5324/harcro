@@ -766,7 +766,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "Halftime"
+     "shortDetail": "10:16 - 3rd"
     }
    },
    "competitions": [
@@ -780,7 +780,7 @@
         "name": "Wildcats",
         "abbreviation": "NU"
        },
-       "score": "7",
+       "score": "10",
        "winner": false
       },
       {
