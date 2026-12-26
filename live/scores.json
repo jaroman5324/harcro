@@ -842,7 +842,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "11:51 - 4th"
+     "shortDetail": "4:32 - 4th"
     }
    },
    "competitions": [
@@ -867,7 +867,7 @@
         "name": "Fighting Illini",
         "abbreviation": "ILL"
        },
-       "score": "28",
+       "score": "35",
        "winner": false
       }
      ]
@@ -880,7 +880,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "End of 1st"
+     "shortDetail": "11:48 - 2nd"
     }
    },
    "competitions": [
@@ -894,7 +894,7 @@
         "name": "Chippewas",
         "abbreviation": "CMU"
        },
-       "score": "7",
+       "score": "10",
        "winner": false
       },
       {
