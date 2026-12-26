@@ -766,7 +766,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "2:00 - 2nd"
+     "shortDetail": "0:32 - 2nd"
     }
    },
    "competitions": [
@@ -791,7 +791,7 @@
         "name": "Cavaliers",
         "abbreviation": "UVA"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       }
      ]
