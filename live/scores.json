@@ -804,7 +804,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "4:09 - 4th"
+     "shortDetail": "2:15 - 4th"
     }
    },
    "competitions": [
@@ -842,7 +842,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "Halftime"
+     "shortDetail": "10:49 - 3rd"
     }
    },
    "competitions": [
@@ -867,7 +867,7 @@
         "name": "Fighting Illini",
         "abbreviation": "ILL"
        },
-       "score": "14",
+       "score": "21",
        "winner": false
       }
      ]
