@@ -880,7 +880,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "12:02 - 4th"
+     "shortDetail": "9:56 - 4th"
     }
    },
    "competitions": [
@@ -905,7 +905,7 @@
         "name": "Thundering Herd",
         "abbreviation": "MRSH"
        },
-       "score": "31",
+       "score": "38",
        "winner": false
       }
      ]
@@ -918,7 +918,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "1:33 - 1st"
+     "shortDetail": "14:54 - 2nd"
     }
    },
    "competitions": [
@@ -932,7 +932,7 @@
         "name": "Knights",
         "abbreviation": "UCF"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       },
       {
