@@ -880,7 +880,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "2:06 - 2nd"
+     "shortDetail": "Halftime"
     }
    },
    "competitions": [
@@ -905,7 +905,7 @@
         "name": "Thundering Herd",
         "abbreviation": "MRSH"
        },
-       "score": "14",
+       "score": "21",
        "winner": false
       }
      ]
