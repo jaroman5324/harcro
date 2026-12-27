@@ -880,7 +880,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "15:00 - 4th"
+     "shortDetail": "12:02 - 4th"
     }
    },
    "competitions": [
@@ -905,7 +905,7 @@
         "name": "Thundering Herd",
         "abbreviation": "MRSH"
        },
-       "score": "24",
+       "score": "31",
        "winner": false
       }
      ]
@@ -918,7 +918,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "6:17 - 1st"
+     "shortDetail": "1:33 - 1st"
     }
    },
    "competitions": [
