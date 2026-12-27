@@ -878,9 +878,9 @@
    "date": "2026-12-26T22:30Z",
    "status": {
     "type": {
-     "state": "in",
-     "completed": false,
-     "shortDetail": "1:46 - 4th"
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
     }
    },
    "competitions": [
@@ -906,7 +906,7 @@
         "abbreviation": "MRSH"
        },
        "score": "41",
-       "winner": false
+       "winner": true
       }
      ]
     }
@@ -918,7 +918,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "1:57 - 2nd"
+     "shortDetail": "End of 2nd"
     }
    },
    "competitions": [
