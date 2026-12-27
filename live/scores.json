@@ -880,7 +880,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "5:01 - 3rd"
+     "shortDetail": "15:00 - 4th"
     }
    },
    "competitions": [
@@ -918,7 +918,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "8:43 - 1st"
+     "shortDetail": "6:17 - 1st"
     }
    },
    "competitions": [
@@ -943,7 +943,7 @@
         "name": "Golden Gophers",
         "abbreviation": "MINN"
        },
-       "score": "0",
+       "score": "3",
        "winner": false
       }
      ]
