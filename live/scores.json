@@ -994,7 +994,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "2:00 - 2nd"
+     "shortDetail": "0:27 - 2nd"
     }
    },
    "competitions": [
@@ -1008,7 +1008,7 @@
         "name": "Wildcats",
         "abbreviation": "ARIZ"
        },
-       "score": "0",
+       "score": "3",
        "winner": false
       },
       {
