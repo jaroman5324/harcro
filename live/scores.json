@@ -956,7 +956,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "0:57 - 2nd"
+     "shortDetail": "End of 2nd"
     }
    },
    "competitions": [
@@ -970,7 +970,7 @@
         "name": "Hokies",
         "abbreviation": "VT"
        },
-       "score": "10",
+       "score": "12",
        "winner": false
       },
       {
@@ -981,7 +981,7 @@
         "name": "Black Knights",
         "abbreviation": "ARMY"
        },
-       "score": "21",
+       "score": "27",
        "winner": false
       }
      ]
