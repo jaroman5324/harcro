@@ -956,7 +956,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "9:47 - 2nd"
+     "shortDetail": "3:12 - 2nd"
     }
    },
    "competitions": [
@@ -981,7 +981,7 @@
         "name": "Black Knights",
         "abbreviation": "ARMY"
        },
-       "score": "14",
+       "score": "21",
        "winner": false
       }
      ]
