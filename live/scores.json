@@ -994,7 +994,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "8:45 - 4th"
+     "shortDetail": "2:00 - 4th"
     }
    },
    "competitions": [
@@ -1019,7 +1019,7 @@
         "name": "Blue Devils",
         "abbreviation": "DUKE"
        },
-       "score": "13",
+       "score": "14",
        "winner": false
       }
      ]
