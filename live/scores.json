@@ -994,7 +994,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "9:30 - 3rd"
+     "shortDetail": "End of 3rd"
     }
    },
    "competitions": [
@@ -1008,7 +1008,7 @@
         "name": "Wildcats",
         "abbreviation": "ARIZ"
        },
-       "score": "3",
+       "score": "17",
        "winner": false
       },
       {
@@ -1019,7 +1019,7 @@
         "name": "Blue Devils",
         "abbreviation": "DUKE"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       }
      ]
