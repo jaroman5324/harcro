@@ -1032,7 +1032,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "12:09 - 3rd"
+     "shortDetail": "9:06 - 3rd"
     }
    },
    "competitions": [
@@ -1057,7 +1057,7 @@
         "name": "Pirates",
         "abbreviation": "ECU"
        },
-       "score": "24",
+       "score": "27",
        "winner": false
       }
      ]
