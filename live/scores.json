@@ -992,9 +992,9 @@
    "date": "2026-12-28T22:00Z",
    "status": {
     "type": {
-     "state": "in",
-     "completed": false,
-     "shortDetail": "2:00 - 4th"
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
     }
    },
    "competitions": [
@@ -1008,8 +1008,8 @@
         "name": "Wildcats",
         "abbreviation": "ARIZ"
        },
-       "score": "17",
-       "winner": false
+       "score": "24",
+       "winner": true
       },
       {
        "team": {
