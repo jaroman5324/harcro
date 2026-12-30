@@ -1182,9 +1182,9 @@
    "date": "2026-12-30T20:00Z",
    "status": {
     "type": {
-     "state": "in",
-     "completed": false,
-     "shortDetail": "1:44 - 4th"
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
     }
    },
    "competitions": [
@@ -1210,7 +1210,7 @@
         "abbreviation": "PSU"
        },
        "score": "27",
-       "winner": false
+       "winner": true
       }
      ]
     }
