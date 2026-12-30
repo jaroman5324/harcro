@@ -1068,9 +1068,9 @@
    "date": "2026-12-29T22:30Z",
    "status": {
     "type": {
-     "state": "in",
-     "completed": false,
-     "shortDetail": "1:10 - 4th"
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
     }
    },
    "competitions": [
@@ -1096,7 +1096,7 @@
         "abbreviation": "OKST"
        },
        "score": "44",
-       "winner": false
+       "winner": true
       }
      ]
     }
@@ -1108,7 +1108,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "14:53 - 1st"
+     "shortDetail": "9:16 - 1st"
     }
    },
    "competitions": [
@@ -1122,7 +1122,7 @@
         "name": "Ducks",
         "abbreviation": "ORE"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       },
       {
