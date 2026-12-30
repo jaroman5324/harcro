@@ -1184,7 +1184,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "4:28 - 3rd"
+     "shortDetail": "End of 3rd"
     }
    },
    "competitions": [
@@ -1209,7 +1209,7 @@
         "name": "Nittany Lions",
         "abbreviation": "PSU"
        },
-       "score": "14",
+       "score": "17",
        "winner": false
       }
      ]
