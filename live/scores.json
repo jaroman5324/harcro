@@ -1146,7 +1146,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "9:02 - 1st"
+     "shortDetail": "5:43 - 1st"
     }
    },
    "competitions": [
@@ -1160,7 +1160,7 @@
         "name": "Tigers",
         "abbreviation": "AUB"
        },
-       "score": "0",
+       "score": "3",
        "winner": false
       },
       {
@@ -1171,7 +1171,7 @@
         "name": "Cardinals",
         "abbreviation": "LOU"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       }
      ]
