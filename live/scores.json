@@ -1108,7 +1108,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "4:11 - 1st"
+     "shortDetail": "1:43 - 1st"
     }
    },
    "competitions": [
@@ -1122,7 +1122,7 @@
         "name": "Ducks",
         "abbreviation": "ORE"
        },
-       "score": "7",
+       "score": "10",
        "winner": false
       },
       {
