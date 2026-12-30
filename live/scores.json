@@ -1184,7 +1184,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "14:56 - 1st"
+     "shortDetail": "11:50 - 1st"
     }
    },
    "competitions": [
@@ -1209,7 +1209,7 @@
         "name": "Nittany Lions",
         "abbreviation": "PSU"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       }
      ]
