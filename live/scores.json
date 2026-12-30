@@ -1070,7 +1070,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "0:20 - 2nd"
+     "shortDetail": "12:30 - 3rd"
     }
    },
    "competitions": [
@@ -1084,7 +1084,7 @@
         "name": "Tigers",
         "abbreviation": "CLEM"
        },
-       "score": "7",
+       "score": "10",
        "winner": false
       },
       {
