@@ -1184,7 +1184,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "6:10 - 1st"
+     "shortDetail": "5:23 - 1st"
     }
    },
    "competitions": [
@@ -1198,7 +1198,7 @@
         "name": "Wildcats",
         "abbreviation": "UK"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       },
       {
