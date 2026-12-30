@@ -1070,7 +1070,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "12:30 - 3rd"
+     "shortDetail": "7:54 - 3rd"
     }
    },
    "competitions": [
@@ -1095,7 +1095,7 @@
         "name": "Cowboys",
         "abbreviation": "OKST"
        },
-       "score": "24",
+       "score": "27",
        "winner": false
       }
      ]
