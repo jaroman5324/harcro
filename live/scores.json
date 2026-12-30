@@ -1108,7 +1108,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "9:16 - 1st"
+     "shortDetail": "4:11 - 1st"
     }
    },
    "competitions": [
@@ -1133,7 +1133,7 @@
         "name": "Cougars",
         "abbreviation": "HOU"
        },
-       "score": "0",
+       "score": "3",
        "winner": false
       }
      ]
