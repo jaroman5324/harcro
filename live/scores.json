@@ -1260,7 +1260,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "2:13 - 4th"
+     "shortDetail": "1:05 - 4th"
     }
    },
    "competitions": [
@@ -1274,7 +1274,7 @@
         "name": "Cornhuskers",
         "abbreviation": "NEB"
        },
-       "score": "15",
+       "score": "22",
        "winner": false
       },
       {
@@ -1298,7 +1298,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "6:23 - 2nd"
+     "shortDetail": "2:44 - 2nd"
     }
    },
    "competitions": [
