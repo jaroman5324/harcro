@@ -1260,7 +1260,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "Halftime"
+     "shortDetail": "10:18 - 3rd"
     }
    },
    "competitions": [
@@ -1285,7 +1285,7 @@
         "name": "Gators",
         "abbreviation": "FLA"
        },
-       "score": "7",
+       "score": "15",
        "winner": false
       }
      ]
