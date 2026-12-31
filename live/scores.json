@@ -1260,7 +1260,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "10:21 - 1st"
+     "shortDetail": "6:29 - 1st"
     }
    },
    "competitions": [
@@ -1285,7 +1285,7 @@
         "name": "Gators",
         "abbreviation": "FLA"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       }
      ]
