@@ -1298,7 +1298,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "3:29 - 3rd"
+     "shortDetail": "End of 3rd"
     }
    },
    "competitions": [
@@ -1312,7 +1312,7 @@
         "name": "Bruins",
         "abbreviation": "UCLA"
        },
-       "score": "24",
+       "score": "27",
        "winner": false
       },
       {
@@ -1336,7 +1336,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "10:45 - 2nd"
+     "shortDetail": "7:38 - 2nd"
     }
    },
    "competitions": [
