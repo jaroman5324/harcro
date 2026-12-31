@@ -1298,7 +1298,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "5:44 - 3rd"
+     "shortDetail": "3:29 - 3rd"
     }
    },
    "competitions": [
@@ -1336,7 +1336,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "End of 1st"
+     "shortDetail": "10:45 - 2nd"
     }
    },
    "competitions": [
@@ -1350,7 +1350,7 @@
         "name": "Rebels",
         "abbreviation": "MISS"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       },
       {
