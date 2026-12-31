@@ -1222,7 +1222,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "2:10 - 3rd"
+     "shortDetail": "End of 3rd"
     }
    },
    "competitions": [
@@ -1236,7 +1236,7 @@
         "name": "Utes",
         "abbreviation": "UTAH"
        },
-       "score": "14",
+       "score": "21",
        "winner": false
       },
       {
