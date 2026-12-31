@@ -1260,7 +1260,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "10:18 - 3rd"
+     "shortDetail": "6:56 - 3rd"
     }
    },
    "competitions": [
@@ -1296,9 +1296,9 @@
    "date": "2026-12-31T19:00Z",
    "status": {
     "type": {
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "shortDetail": "12/31 - 2:00 PM EST"
+     "shortDetail": "15:00 - 1st"
     }
    },
    "competitions": [
