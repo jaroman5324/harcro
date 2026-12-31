@@ -1222,7 +1222,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "9:55 - 2nd"
+     "shortDetail": "5:48 - 2nd"
     }
    },
    "competitions": [
@@ -1247,7 +1247,7 @@
         "name": "Hurricanes",
         "abbreviation": "MIA"
        },
-       "score": "7",
+       "score": "10",
        "winner": false
       }
      ]
