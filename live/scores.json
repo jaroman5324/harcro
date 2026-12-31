@@ -1296,9 +1296,9 @@
    "date": "2026-12-31T19:00Z",
    "status": {
     "type": {
-     "state": "in",
-     "completed": false,
-     "shortDetail": "2:16 - 4th"
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
     }
    },
    "competitions": [
@@ -1313,7 +1313,7 @@
         "abbreviation": "UCLA"
        },
        "score": "30",
-       "winner": false
+       "winner": true
       },
       {
        "team": {
@@ -1336,7 +1336,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "0:29 - 2nd"
+     "shortDetail": "Halftime"
     }
    },
    "competitions": [
