@@ -1298,7 +1298,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "Halftime"
+     "shortDetail": "12:10 - 3rd"
     }
    },
    "competitions": [
@@ -1336,7 +1336,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "5:45 - 1st"
+     "shortDetail": "5:05 - 1st"
     }
    },
    "competitions": [
@@ -1361,7 +1361,7 @@
         "name": "Trojans",
         "abbreviation": "USC"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       }
      ]
