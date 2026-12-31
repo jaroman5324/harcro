@@ -1298,7 +1298,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "7:28 - 4th"
+     "shortDetail": "2:16 - 4th"
     }
    },
    "competitions": [
@@ -1336,7 +1336,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "1:13 - 2nd"
+     "shortDetail": "0:29 - 2nd"
     }
    },
    "competitions": [
@@ -1350,7 +1350,7 @@
         "name": "Rebels",
         "abbreviation": "MISS"
        },
-       "score": "7",
+       "score": "14",
        "winner": false
       },
       {
@@ -1361,7 +1361,7 @@
         "name": "Trojans",
         "abbreviation": "USC"
        },
-       "score": "10",
+       "score": "17",
        "winner": false
       }
      ]
