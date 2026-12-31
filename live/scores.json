@@ -1220,9 +1220,9 @@
    "date": "2026-12-31T00:30Z",
    "status": {
     "type": {
-     "state": "in",
-     "completed": false,
-     "shortDetail": "2:00 - 4th"
+     "state": "post",
+     "completed": true,
+     "shortDetail": "Final"
     }
    },
    "competitions": [
@@ -1237,7 +1237,7 @@
         "abbreviation": "UTAH"
        },
        "score": "35",
-       "winner": false
+       "winner": true
       },
       {
        "team": {
@@ -1724,11 +1724,11 @@
      "competitors": [
       {
        "team": {
-        "location": "TBD",
-        "displayName": "TBD",
-        "shortDisplayName": "TBD",
-        "name": "TBD",
-        "abbreviation": "TBD"
+        "location": "Utah",
+        "displayName": "Utah Utes",
+        "shortDisplayName": "Utah",
+        "name": "Utes",
+        "abbreviation": "UTAH"
        },
        "score": "0",
        "winner": false
