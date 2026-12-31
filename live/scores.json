@@ -1298,7 +1298,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "9:07 - 3rd"
+     "shortDetail": "5:44 - 3rd"
     }
    },
    "competitions": [
@@ -1336,7 +1336,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "2:17 - 1st"
+     "shortDetail": "End of 1st"
     }
    },
    "competitions": [
@@ -1361,7 +1361,7 @@
         "name": "Trojans",
         "abbreviation": "USC"
        },
-       "score": "7",
+       "score": "10",
        "winner": false
       }
      ]
