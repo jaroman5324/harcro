@@ -1412,7 +1412,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "5:38 - 2nd"
+     "shortDetail": "2:18 - 2nd"
     }
    },
    "competitions": [
@@ -1426,7 +1426,7 @@
         "name": "Fighting Irish",
         "abbreviation": "ND"
        },
-       "score": "20",
+       "score": "21",
        "winner": false
       },
       {
@@ -1437,7 +1437,7 @@
         "name": "Hawkeyes",
         "abbreviation": "IOWA"
        },
-       "score": "6",
+       "score": "12",
        "winner": false
       }
      ]
