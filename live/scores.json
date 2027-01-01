@@ -1450,7 +1450,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "2:00 - 2nd"
+     "shortDetail": "Halftime"
     }
    },
    "competitions": [
@@ -1464,7 +1464,7 @@
         "name": "Bulldogs",
         "abbreviation": "UGA"
        },
-       "score": "14",
+       "score": "17",
        "winner": false
       },
       {
