@@ -1412,7 +1412,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "14:22 - 1st"
+     "shortDetail": "7:21 - 1st"
     }
    },
    "competitions": [
@@ -1426,7 +1426,7 @@
         "name": "Fighting Irish",
         "abbreviation": "ND"
        },
-       "score": "0",
+       "score": "7",
        "winner": false
       },
       {
