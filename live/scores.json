@@ -1412,7 +1412,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "2:18 - 2nd"
+     "shortDetail": "1:30 - 2nd"
     }
    },
    "competitions": [
@@ -1437,7 +1437,7 @@
         "name": "Hawkeyes",
         "abbreviation": "IOWA"
        },
-       "score": "12",
+       "score": "14",
        "winner": false
       }
      ]
