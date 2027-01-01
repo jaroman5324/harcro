@@ -1374,7 +1374,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "4:34 - 3rd"
+     "shortDetail": "1:16 - 3rd"
     }
    },
    "competitions": [
@@ -1388,7 +1388,7 @@
         "name": "Tigers",
         "abbreviation": "MIZ"
        },
-       "score": "21",
+       "score": "24",
        "winner": false
       },
       {
@@ -1399,7 +1399,7 @@
         "name": "Bears",
         "abbreviation": "BAY"
        },
-       "score": "16",
+       "score": "22",
        "winner": false
       }
      ]
