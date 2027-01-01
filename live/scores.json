@@ -1483,44 +1483,6 @@
    ]
   },
   {
-   "date": "2027-01-02T01:00Z",
-   "status": {
-    "type": {
-     "state": "pre",
-     "completed": false,
-     "shortDetail": "1/1 - 8:00 PM EST"
-    }
-   },
-   "competitions": [
-    {
-     "competitors": [
-      {
-       "team": {
-        "location": "Wake Forest",
-        "displayName": "Wake Forest Demon Deacons",
-        "shortDisplayName": "Wake Forest",
-        "name": "Demon Deacons",
-        "abbreviation": "WAKE"
-       },
-       "score": "0",
-       "winner": false
-      },
-      {
-       "team": {
-        "location": "Texas",
-        "displayName": "Texas Longhorns",
-        "shortDisplayName": "Texas",
-        "name": "Longhorns",
-        "abbreviation": "TEX"
-       },
-       "score": "0",
-       "winner": false
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2027-01-02T17:00Z",
    "status": {
     "type": {
@@ -1588,6 +1550,44 @@
         "shortDisplayName": "Memphis",
         "name": "Tigers",
         "abbreviation": "MEM"
+       },
+       "score": "0",
+       "winner": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02T21:00Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "completed": false,
+     "shortDetail": "1/2 - 4:00 PM EST"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "team": {
+        "location": "Wake Forest",
+        "displayName": "Wake Forest Demon Deacons",
+        "shortDisplayName": "Wake Forest",
+        "name": "Demon Deacons",
+        "abbreviation": "WAKE"
+       },
+       "score": "0",
+       "winner": false
+      },
+      {
+       "team": {
+        "location": "Texas",
+        "displayName": "Texas Longhorns",
+        "shortDisplayName": "Texas",
+        "name": "Longhorns",
+        "abbreviation": "TEX"
        },
        "score": "0",
        "winner": false
