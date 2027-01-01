@@ -1450,7 +1450,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "End of 3rd"
+     "shortDetail": "9:59 - 4th"
     }
    },
    "competitions": [
@@ -1464,7 +1464,7 @@
         "name": "Bulldogs",
         "abbreviation": "UGA"
        },
-       "score": "17",
+       "score": "23",
        "winner": false
       },
       {
