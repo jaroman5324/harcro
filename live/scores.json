@@ -1374,7 +1374,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "12:06 - 3rd"
+     "shortDetail": "10:08 - 3rd"
     }
    },
    "competitions": [
@@ -1399,7 +1399,7 @@
         "name": "Bears",
         "abbreviation": "BAY"
        },
-       "score": "10",
+       "score": "16",
        "winner": false
       }
      ]
