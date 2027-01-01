@@ -1735,11 +1735,11 @@
       },
       {
        "team": {
-        "location": "TBD",
-        "displayName": "TBD",
-        "shortDisplayName": "TBD",
-        "name": "TBD",
-        "abbreviation": "TBD"
+        "location": "Notre Dame",
+        "displayName": "Notre Dame Fighting Irish",
+        "shortDisplayName": "Notre Dame",
+        "name": "Fighting Irish",
+        "abbreviation": "ND"
        },
        "score": "0",
        "winner": false
