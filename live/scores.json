@@ -1412,7 +1412,7 @@
     "type": {
      "state": "in",
      "completed": false,
-     "shortDetail": "14:13 - 4th"
+     "shortDetail": "10:03 - 4th"
     }
    },
    "competitions": [
@@ -1426,7 +1426,7 @@
         "name": "Fighting Irish",
         "abbreviation": "ND"
        },
-       "score": "28",
+       "score": "31",
        "winner": false
       },
       {
@@ -1521,12 +1521,12 @@
    ]
   },
   {
-   "date": "2027-01-02T20:30Z",
+   "date": "2027-01-02T21:00Z",
    "status": {
     "type": {
      "state": "pre",
      "completed": false,
-     "shortDetail": "1/2 - 3:30 PM EST"
+     "shortDetail": "1/2 - 4:00 PM EST"
     }
    },
    "competitions": [
